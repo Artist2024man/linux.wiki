@@ -3,18 +3,17 @@
 <img width="1357" height="553" alt="image" src="https://github.com/user-attachments/assets/ca8a7c30-15af-4831-b1da-26a4a1b992f4" />
 
 ### 2.上传并解压
-> 2.1使用scp命令将文件传输到服务器上:
-`scp -P 62485 mihomo-linux-arm64-v1.19.13.gz mci@192.168.1.1:~/`
-> 2.2登录服务器后，找到文件解压并重命名文件为“myproxy”
+1. 使用scp命令将文件传输到服务器上: `scp -P 62485 mihomo-linux-arm64-v1.19.13.gz mci@192.168.1.1:~/`
+2. 登录服务器后: `ssh mci@192.168.1.1 -p 62485`
+3. 解压文件： `gunzip mihomo-linux-arm64-v1.19.13.gz`
+4. 重命名： `mv mihomo-linux-arm64-v1.19.13 myproxy`
+5. 给可执行权限： `chmod +x myproxy`
 
-`ssh mci@192.168.1.1 -p 62485`
+### 3.配置
+请参考：
 
-`gunzip mihomo-linux-arm64-v1.19.13.gz`
+### 4.启动
+1. 假设配置文件路径: /home/mci/config.yaml
+2. 启动: `myproxy -d /home/mci`
 
-`mv mihomo-linux-arm64-v1.19.13 myproxy`
-
-### 3.配置&启动
-
-> 假设你的配置文件所在地：/home/mci/config.yaml
-
-`myproxy -d /home/mci`
+**该教程仅用于个人学习研究使用。**
