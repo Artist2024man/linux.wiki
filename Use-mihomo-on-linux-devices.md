@@ -10,7 +10,8 @@
 5. 给可执行权限： `chmod +x myproxy`
 
 ### 3.配置
-请参考：
+1. 请参考：https://github.com/Artist2024man/linux/blob/main/config.yaml
+2. 不建议使用socks5类型的代理，可以使用vmess、vless等其他协议，传送门：https://wiki.metacubex.one/config/proxies/vmess/
 
 ### 4.启动
 1. 假设配置文件路径: /home/mci/config.yaml
